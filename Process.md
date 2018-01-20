@@ -4,14 +4,16 @@
 
 Success Response:
 
-Code: `200 `
+Code: `200`
 Content: Academe, n.: An ancient school where morality and philosophy were taught. Academy, n.: A modern school where football is taught. (Ambrose Bierce)
+
 ---
+
   `POST /user/registration` `[firstname, lastname, email, birthyear]` Saves input data if user is not yet in the database.
 
 Success Response:
 
-Code: `200 `
+Code: `200`
 Content: 
 If registered, 
 ```
@@ -22,14 +24,14 @@ else creates new user and returns
 "New user is registered"
 ```
 ---
-  `GET /user/id`  `[firstname, lastname, email, birthyear] ` Returns id of given user.
+  `GET /user/id`  `[firstname, lastname, email, birthyear]` Returns id of given user.
 
 Success Response:
 
-Code: `200 `
+Code: `200`
 Content: 11
 ---
-  `GET /recommendation`  `[userId, city] ` Returns 5 recommended activities.
+  `GET /recommendation`  `[userId, city]` Returns 5 recommended activities.
 
 Success Response:
 
