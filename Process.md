@@ -38,7 +38,46 @@ Content: 11
 Success Response:
 
 Code: `200`
-Content: TODO
+Content: 
+```json
+[ {
+  "itemId" : "41",
+  "city" : "Pula",
+  "name" : "Forte Village Challenge Sardinia 2018",
+  "topic" : "Triathlon",
+  "from" : "2018-10-26T22:00:00Z",
+  "to" : "2018-10-28T22:59:59Z"
+}, {
+  "itemId" : "6",
+  "city" : "Pula",
+  "name" : "Registration - Without Hotel - RELAY",
+  "topic" : "Other endurance",
+  "from" : "2018-10-26T22:00:00Z",
+  "to" : "2018-10-28T22:59:59Z"
+}, {
+  "itemId" : "71",
+  "city" : "Pula",
+  "name" : "Registration - Without Hotel - HALF",
+  "topic" : "Other endurance",
+  "from" : "2018-10-26T22:00:00Z",
+  "to" : "2018-10-28T22:59:59Z"
+}, {
+  "itemId" : "46",
+  "city" : "Pula",
+  "name" : "Discounted Registration - With 4 Nights at 4* Hotel (FREE Upgrade to 5* until 31/03/18!) - HALF FV",
+  "topic" : "Other endurance",
+  "from" : "2018-10-26T22:00:00Z",
+  "to" : "2018-10-28T22:59:59Z"
+}, {
+  "itemId" : "72",
+  "city" : "Pula",
+  "name" : "Discounted Registration - With 3 Nights at 4* Hotel (FREE Upgrade to 5* until 31/03/18!) - HALF FV",
+  "topic" : "Other endurance",
+  "from" : "2018-10-26T22:00:00Z",
+  "to" : "2018-10-28T22:59:59Z"
+} ]
+
+```
 
 ---
 
@@ -47,4 +86,4 @@ Content: TODO
 Success Response:
 
 Code: `200`
-Content: TODO
+Content: 31
