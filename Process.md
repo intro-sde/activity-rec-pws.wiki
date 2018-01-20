@@ -30,17 +30,21 @@ Success Response:
 
 Code: `200`
 Content: 11
+
 ---
+
   `GET /recommendation`  `[userId, city]` Returns 5 recommended activities.
 
 Success Response:
 
-Code: `200 `
+Code: `200`
 Content: TODO
+
 ---
+
   `POST /user/id`  `[itemId, userId, rating] ` Saves item as user preference and adds rating.
 
 Success Response:
 
-Code: `200 `
+Code: `200`
 Content: TODO
